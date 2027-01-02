@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: python-box
-  version: "8.3.1"
-  sha256: 8cbec883193e740ac7b12c69de670e0b0a794262727edaf8617ce439ce401873
+  version: "8.3.2"
+  sha256: a9db83a9e79514693a393dd1173dcd3e06daeb80e45994b644ecdb211f1f3ee5
 
 package:
   name: ${{ name|lower }}
